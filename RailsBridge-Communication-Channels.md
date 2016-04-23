@@ -1,5 +1,7 @@
 There are **lots** of ways that RailsBridge communicates with itself and with the general public. Let's try to document them!
 
+This is mostly representative of the larger RailsBridge organization — lots of individual chapters have other ways that they communicate internal to the chapter.
+
 TODO: Add how one would get access to each of these things / how to find out who has admin rights.
 
 ## Internal Communication
